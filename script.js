@@ -1,0 +1,1 @@
+console.log("System initialized. Welcome Agent.");

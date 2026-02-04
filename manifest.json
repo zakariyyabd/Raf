@@ -1,0 +1,8 @@
+{
+  "short_name": "SME INTEL",
+  "name": "Depot SME Agadir Intelligence",
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#000000",
+  "background_color": "#000000"
+}
